@@ -21,4 +21,4 @@ Endpoint Management & OS Deployment: SCCM & Intune experience
 
 ---
 
-I welcome any feedback or collaboration opportunities!
+I welcome any feedback or collaboration opportunities!f
