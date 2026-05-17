@@ -10,7 +10,7 @@ Enterprise-grade DevOps repositories covering Infrastructure as Code (Terraform)
 Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment velocity, operational resilience, and production reliability.
 
 
-### Professional Profile  
+## Professional Profile  
 
 
 ## Architecture Overview
