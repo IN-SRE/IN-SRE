@@ -51,5 +51,3 @@ readme.md files of each projects
    NASA, Wipro Video and wipro certificates mentioned
 
 ---
-
-I welcome any feedback or collaboration opportunities!
