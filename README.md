@@ -42,7 +42,7 @@ readme.md files of each projects
 
 - **IaC:** Terraform — Custom module design, remote state management, workspace strategy  
 - **Containers & Orchestration:** Kubernetes, Docker, Helm chart authoring  
-- **GitOps & CI/CD:** ArgoCD, GitHub Actions  
+- **GitOps & CI/CD:** ArgoCD, GitHub Actions, AWS CodePipeline 
 - **Node Lifecycle & Scaling:** Karpenter
 - **Observability & Reliability:** OpenTelemetry, Prometheus, Grafana
 - **Cloud:** AWS,Azure
