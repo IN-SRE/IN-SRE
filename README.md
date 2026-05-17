@@ -38,8 +38,8 @@ readme.md files of each projects
    
 ## Core Technical Stack
 
-- **Layer Stack / IaC:** Terraform — Custom module design, remote state management, workspace strategy  
-- **Containers & Orchestration:** Kubernetes (CKA in progress), Docker, Helm chart authoring  
+- **IaC:** Terraform — Custom module design, remote state management, workspace strategy  
+- **Containers & Orchestration:** Kubernetes, Docker, Helm chart authoring  
 - **GitOps & CI/CD:** ArgoCD, GitHub Actions  
 - **Node Lifecycle & Scaling:** Karpenter
 - **Observability & Reliability:** OpenTelemetry, Prometheus, Grafana
