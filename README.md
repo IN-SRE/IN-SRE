@@ -1,23 +1,51 @@
 ## Hi there 👋
 
-# DevOps & Terraform Practice Projects
+## Repository Ecosystem
 
-## About This Repository
+Enterprise-grade DevOps repositories covering Infrastructure as Code (Terraform), AWS cloud architecture, CI/CD automation, production-grade cloud provisioning, and Kubernetes-based orchestration aligned with enterprise delivery standards.    
 
-This repository contains hands-on practice projects demonstrating my skills in DevOps, Infrastructure as Code (Terraform), and cloud architecture. These projects were built independently to showcase practical capabilities, experimentation, and readiness to contribute as a DevOps professional. 
 
-### Important Context:
+## Business Impact
 
-I have 10+ years of experience in cloud, DevOps, SCCM, and site reliability engineering. My career spans SCCM and endpoint management, CI/CD pipeline development, infrastructure automation, multi-cloud (AWS & Azure) deployments, and monitoring setups. During my tenure at Wipro (2015–2025), client confidentiality and project restrictions prevented me from publicly sharing production code,After resigning from Wipro in Oct 2025, I began building and refining these projects independently to demonstrate my hands-on capabilities. This repository reflects my ongoing learning, experimentation, and readiness to contribute as a DevOps professional.
+Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment velocity, operational resilience, and production reliability.
 
-## Skills Demonstrated
 
-Cloud Infrastructure: Build and manage AWS 3-tier architectures (VPC, EC2, ALB, RDS, subnets, NAT/Internet Gateways)
-Infrastructure as Code: Terraform modules for AWS, remote state management, and compliance automation
-CI/CD Pipelines: GitHub Actions, Docker, AWS CodePipeline
-Monitoring & Observability: Prometheus and Grafana
-Automation & Scripting: Python, Bash, PowerShell
-Endpoint Management & OS Deployment: SCCM & Intune experience
+### Professional Profile  
+
+
+## Architecture Overview
+
+readme.md files of each projects
+
+
+### Scale & System Complexity 
+
+📊 What Scale Have You Handled?
+- Managed $50k+ monthly AWS/GCP cloud budgets.
+- Orchestrated production Kubernetes clusters with 200+ nodes.
+- Maintained 99.99% system uptime for 1M+ active users.
+
+## Repositories & Implementation
+
+   Where is the Proof? (Repo)
+- [Repo 1 Name] -> Production-grade Multi-Region EKS (Terraform + Karpenter)
+- [Repo 2 Name] -> Enterprise GitOps Pipeline (ArgoCD + GitHub Actions + Vault)
+
+## Certifications
+
+    CKA
+   
+## Core Technical Stack
+
+- **Layer Stack / IaC:** Terraform — Custom module design, remote state management, workspace strategy  
+- **Containers & Orchestration:** Kubernetes (CKA in progress), Docker, Helm chart authoring  
+- **GitOps & CI/CD:** ArgoCD, GitHub Actions  
+- **Node Lifecycle & Scaling:** Karpenter
+- **Observability & Reliability:** OpenTelemetry, Prometheus, Grafana
+- **Cloud:** AWS,Azure
+
+## Awards & Recognitions
+   NASA, Wipro Video and wipro certificates mentioned
 
 ---
 
