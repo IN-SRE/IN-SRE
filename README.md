@@ -48,6 +48,6 @@ readme.md files of each projects
 - **Cloud:** AWS,Azure
 
 ## Awards & Recognitions
-   NASA, Wipro Video and wipro certificates mentioned
+   NASA,wipro video (careful it is saying app packager), wipro certificates mentioned
 
 ---
