@@ -21,6 +21,7 @@ readme.md files of each projects
 ### Scale & System Complexity 
 
 📊 What Scale Have You Handled?
+- Real project context — industry, company size, actual problem solved. "Enterprise" means nothing without context.
 - Managed $50k+ monthly AWS/GCP cloud budgets.
 - Orchestrated production Kubernetes clusters with 200+ nodes.
 - Maintained 99.99% system uptime for 1M+ active users.
