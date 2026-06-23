@@ -2,12 +2,12 @@
 
 ## Repository Ecosystem
 
-Enterprise-grade DevOps repositories covering Infrastructure as Code (Terraform), AWS cloud architecture, CI/CD automation, production-grade cloud provisioning, and Kubernetes-based orchestration aligned with enterprise delivery standards.    
+Building a repository ecosystem focused on Infrastructure as Code (Terraform), AWS cloud architecture, CI/CD automation, and Kubernetes orchestration, progressively enhanced through project-driven implementations and aligned with enterprise delivery standards.  
 
 
 ## Business Impact
 
-Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment velocity, operational resilience, and production reliability.
+Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment velocity, operational resilience, centralised governance and production reliability.
 
 
 ## Professional Profile  
