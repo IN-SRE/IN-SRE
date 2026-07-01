@@ -48,6 +48,11 @@ readme.md files of each projects
 - **Cloud:** AWS,Azure
 
 ## Awards & Recognitions
-   NASA, wipro certificates mentioned
+
+- **NASA Human Exploration Rover Challenge** — Selected to represent SRM University on a global engineering stage; served as **Rover Design Lead**, engineering a vehicle to withstand simulated extraterrestrial terrain under NASA evaluation criteria.
+
+- **Archimedes Award, Wipro Limited** — Wipro's top technical innovation honour, awarded for **outstanding engineering contributions to enterprise infrastructure systems**.
+
+- **Inspiring Performance Award, Wipro Limited** — Recognised for **technical leadership and crisis resolution** during high-stakes delivery milestones, ensuring business continuity under pressure.
 
 ---
