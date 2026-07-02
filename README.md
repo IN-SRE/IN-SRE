@@ -36,16 +36,20 @@ readme.md files of each projects
 
 ## Certifications
 
-    CKA
-   
+- **Certified Kubernetes Administrator (CKA)** — *In Progress, scheduled August 2026*
+
 ## Core Technical Stack
 
-- **IaC:** Terraform — Custom module design, remote state management, workspace strategy  
-- **Containers & Orchestration:** Kubernetes, Docker, Helm chart authoring  
-- **GitOps & CI/CD:** ArgoCD, GitHub Actions, AWS CodePipeline 
-- **Node Lifecycle & Scaling:** Karpenter
-- **Observability & Reliability:** OpenTelemetry, Prometheus, Grafana
-- **Cloud:** AWS,Azure
+| Domain | Tools & Expertise |
+|---|---|
+| **Cloud Platforms & Architecture** | AWS — multi-region architecture |
+| **Infrastructure as Code (IaC)** | Terraform — reusable modules, multi-environment state management |
+| **Container Platform** | Kubernetes (EKS), Docker, Helm |
+| **CI/CD** | GitHub Actions, Jenkins |
+| **GitOps & Platform Automation** | ArgoCD (GitOps), Karpenter (node autoscaling), OpenTelemetry (distributed tracing) |
+| **Configuration & Scripting** | Ansible, Python |
+| **Security & Secrets Management** | HashiCorp Vault, AWS Secrets Manager, Trivy, Checkov, tfsec |
+| **Observability** | Prometheus, Grafana, Amazon CloudWatch |
 
 ## Awards & Recognitions
 
