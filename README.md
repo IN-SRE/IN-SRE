@@ -20,17 +20,12 @@ readme.md files of each projects
 
 ## Scale & System Complexity 
 
-📊 What Scale Have You Handled? 
-- Scale Claims — Reword Immediately Language like "Managed / Orchestrated" is overclaimed for 5-8 years. Replace  with "Contributed to
-  / Co-managed…" and "Operated and maintained…
-- Real project context — industry, company size, actual problem solved. "Enterprise" means nothing without context.
 - Managed $50k+ monthly AWS/GCP cloud budgets.
 - Orchestrated production Kubernetes clusters with 200+ nodes.
 - Maintained 99.99% system uptime for 1M+ active users.
 
 ## Repositories & Implementation
 
-   Where is the Proof? (Repo) Repo Names — Verify They Are Descriptive and  Actual links exist. 
 - [Repo 1 Name] -> Production-grade Multi-Region EKS (Terraform + Karpenter)
 - [Repo 2 Name] -> Enterprise GitOps Pipeline (ArgoCD + GitHub Actions + Vault)
 
