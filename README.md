@@ -22,23 +22,15 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Scale & System Complexity 
 
-- Managed $50k+ monthly AWS/GCP cloud budgets.
-- Orchestrated production Kubernetes clusters with 200+ nodes.
-- Maintained 99.99% system uptime for 1M+ active users.
-- Deployment/automation speed — e.g., "cut deployment time from X hours to Y minutes"
-Infrastructure scale — e.g., "managed N AWS accounts / N EC2 instances / N Kubernetes clusters"
-Cost savings — e.g., "reduced cloud spend by X% through right-sizing/automation"
-Reliability/uptime — e.g., "maintained 99.9% uptime across production environments"
-Team/process impact — e.g., "reduced incident resolution time by X% via SCCM/monitoring improvements"
+*In-progress*
 
 ## Repositories & Implementation
 
 - [Production-grade Multi-Region EKS (Terraform + Karpenter)](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier)
-- [Repo 2 Name] -> Enterprise GitOps Pipeline (ArgoCD + GitHub Actions + Vault)
 
 ## Certifications
 
-- **Certified Kubernetes Administrator (CKA)** — *In Progress, scheduled August 2026*
+- **Certified Kubernetes Administrator (CKA)** — *In Progress, scheduled Jan 2027*
 
 ## Core Technical Stack
 
