@@ -17,7 +17,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Architecture Overview
 
-readme.md files of each projects
+[architecture1](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier/readme.md)
 
 
 ## Scale & System Complexity 
@@ -33,7 +33,7 @@ Team/process impact — e.g., "reduced incident resolution time by X% via SCCM/m
 
 ## Repositories & Implementation
 
-- [Repo 1 Name] -> Production-grade Multi-Region EKS (Terraform + Karpenter)
+- [Production-grade Multi-Region EKS (Terraform + Karpenter)](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier)
 - [Repo 2 Name] -> Enterprise GitOps Pipeline (ArgoCD + GitHub Actions + Vault)
 
 ## Certifications
