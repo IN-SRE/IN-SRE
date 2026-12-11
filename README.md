@@ -26,7 +26,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Certifications
 
-- **Certified Kubernetes Administrator (CKA)** — *In Progress, scheduled Jan 2027*
+- **Certified Kubernetes Administrator (CKA)** — *In Progress, exam scheduled Jan 2027*
 
 ## Core Technical Stack
 
