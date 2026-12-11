@@ -17,7 +17,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Architecture Overview
 
-[architecture1](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier/readme.md)
+[Reference Architecture]([https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier/readme.md)]
 
 
 ## Scale & System Complexity 
