@@ -17,7 +17,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Architecture Overview
 
-[Regulated Banking & Payment Platform Architecture](https://github.com/IN-SRE/Regulated-Banking-and-Payment-Platform/readme.md)
+[Regulated Banking & Payment Platform Architecture](https://github.com/IN-SRE/Regulated-Banking-and-Payment-Platform/blob/main/Docs/readme.md)
 
 
 ## Scale & System Complexity 
@@ -26,7 +26,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Repositories & Implementation
 
-- [Production-grade Multi-Region EKS (Terraform + Karpenter)](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier)
+- [Regulated Banking & Payment Platform](https://github.com/IN-SRE/Regulated-Banking-and-Payment-Platform)
 
 ## Certifications
 
