@@ -7,7 +7,7 @@ Building a repository ecosystem focused on Infrastructure as Code (Terraform), A
 
 ## Business Impact
 
-Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment velocity, operational resilience, centralised governance and production reliability.
+Focused on engineering cloud-native infrastructure that scales with product growth, combining Kubernetes orchestration, intelligent autoscaling, and observability with OpenTelemetry to improve deployment, operational resilience, centralised governance and production reliability.
 
 
 ## Professional Profile  
