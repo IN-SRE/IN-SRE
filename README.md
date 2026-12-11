@@ -17,7 +17,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Architecture Overview
 
-[Reference Architecture](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier/readme.md)
+[Regulated Banking & Payment Platform Architecture](https://github.com/IN-SRE/terraform-aws-governed-landingzone-3tier/readme.md)
 
 
 ## Scale & System Complexity 
