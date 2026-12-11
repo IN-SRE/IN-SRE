@@ -17,7 +17,7 @@ I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**
 
 ## Architecture Overview
 
-[Regulated Banking & Payment Platform Architecture](https://github.com/IN-SRE/Regulated-Banking-and-Payment-Platform/blob/main/Docs/readme.md)
+- [Regulated Banking & Payment Platform Architecture](https://github.com/IN-SRE/Regulated-Banking-and-Payment-Platform/blob/main/Docs/readme.md)
 
 
 ## Repositories & Implementation
