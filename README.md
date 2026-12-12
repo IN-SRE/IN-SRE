@@ -12,7 +12,7 @@ Focused on engineering cloud-native infrastructure that scales with product grow
 
 ## Professional Profile  
 
-I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**, evolving from **Systems & Endpoint Operations (SCCM)** into **AWS, Terraform, Kubernetes, and cloud-native platform engineering**. Most recently, I worked as a **Senior Software Engineer at Wipro Limited until December 2025**, including a **4-year onsite engagement in Belfast, UK**, supporting enterprise US-based operations. Since January 2026, I have been on a **personal sabbatical**, while continuing to invest in my engineering career through **hands-on Cloud-Native Projects, continuous technical upskilling, and CKA preparation**.
+I am a **Senior DevOps & Platform Engineer** with **11+ years of IT experience**, evolving from **Systems & Endpoint Operations (SCCM)** into **AWS, Terraform, Kubernetes, and cloud-native platform engineering**. Most recently, I worked as a **Senior Software Engineer at Wipro Limited until December 2025**, including a **4-year onsite engagement in Belfast, UK**, supporting enterprise US-based operations. Since January 2026, I have been on a **planned career break**, while continuing to invest in my engineering career through **hands-on Cloud-Native Projects, continuous technical upskilling, and CKA preparation**.
 
 
 ## Architecture Overview
